@@ -1,0 +1,7 @@
+Reproduction instructions
+1. Sign in to GA6 with your own authorized account and open the chart from Question 2 while the challenge is active.
+2. Read the assignment ID displayed above the chart.
+3. Select each date button D01 through D12 in order. Read the exact USD revenue shown below the buttons. Do not estimate values from the axes.
+4. Remove the USD label and any thousands separators, and store each amount as a whole-dollar integer under its date code.
+5. Write a JSON object with keys assignment (the displayed ID) and values (the date-to-integer mapping). Verify all 12 dates and exact values against the displayed chart.
+6. Publish report.json, README.md and extract.txt together in a single commit and submit the public commit-specific report.json permalink.
