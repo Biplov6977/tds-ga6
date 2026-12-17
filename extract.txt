@@ -1,7 +1,10 @@
 Reproduction instructions
-1. Sign in to GA6 with your own authorized account and open the chart from Question 2 while the challenge is active.
-2. Read the assignment ID displayed above the chart.
-3. Select each date button D01 through D12 in order. Read the exact USD revenue shown below the buttons. Do not estimate values from the axes.
-4. Remove the USD label and any thousands separators, and store each amount as a whole-dollar integer under its date code.
-5. Write a JSON object with keys assignment (the displayed ID) and values (the date-to-integer mapping). Verify all 12 dates and exact values against the displayed chart.
-6. Publish report.json, README.md and extract.txt together in a single commit and submit the public commit-specific report.json permalink.
+
+1. Open the authenticated GA6 Q2 chart using the assignment page's Open your chart link while the chart is available.
+2. Confirm the displayed assignment ID is faa83e992d295d39f0ce7f79.
+3. Select Week 1 in the Week dropdown. Click each date button D01 through D06, one at a time. After each click, confirm the selected date shown below the buttons and read the exact whole-dollar number displayed beside USD. Record it under that date code.
+4. Select Week 2 and repeat for D07 through D12. Read the displayed numeric readout, not the approximate bar height or axis ticks.
+5. Verify the report includes exactly D01 through D12, all as integer values, and the matching assignment ID. Write these as the assignment and values fields in report.json.
+6. Commit report.json, README.md, and extract.txt together. Submit the public GitHub permalink to report.json at that commit.
+
+For this report the date-button readouts were captured as screenshots and transcribed visually.
